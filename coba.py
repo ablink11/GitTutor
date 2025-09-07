@@ -20,6 +20,8 @@ print("Transpose of A:\n", transpose_A)
 # Matrix determinant
 det_A = np.linalg.det(A)
 print("Determinant of A:", det_A)
+print("this is a test")
+
 
 # Matrix inverse
 inv_A = np.linalg.inv(A)
